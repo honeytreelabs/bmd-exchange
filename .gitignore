@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# devenv / direnv local state (devenv.nix, devenv.yaml and devenv.lock stay tracked)
+.devenv/
+.direnv/
+.envrc
+
+# Confidential sample data (real account data - keep in-house, never commit)
+samples/*.csv
